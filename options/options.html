@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="optTitle">Color Inverter – Site Settings</title>
+  <script src="../theme-init.js"></script>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="page-header">
+      <h1 data-i18n="optTitle">Color Inverter – Site Settings</h1>
+      <button id="theme-toggle" class="theme-toggle" data-i18n-title="themeToggleDark" data-i18n-aria-label="themeToggleDark" title="Switch to dark mode" aria-label="Switch to dark mode">🌙</button>
+    </div>
+    <p class="description" data-i18n="optDescription">
+      Manage which domains have color inversion and/or monochrome filters.
+      More specific domains override less specific ones
+      (e.g. <code>sub.example.com</code> overrides <code>example.com</code>).
+    </p>
+
+    <!-- Import / Export -->
+    <div class="io-section">
+      <h2 data-i18n="optImportExport">Import / Export</h2>
+      <div class="io-buttons">
+        <button id="btn-export" type="button" data-i18n="btnExport">Export JSON</button>
+        <button id="btn-import" type="button" data-i18n="btnImport">Import JSON</button>
+        <input type="file" id="file-import" accept=".json" style="display:none;">
+      </div>
+    </div>
+
+    <!-- Add new domain form -->
+    <div class="add-form">
+      <h2 data-i18n="optAddDomain">Add Domain</h2>
+      <div class="form-row">
+        <label for="new-domain" class="sr-only" data-i18n="labelDomainName">Domain name</label>
+        <input type="text" id="new-domain" data-i18n-placeholder="placeholderDomain" placeholder="e.g. example.com" autocomplete="off" spellcheck="false">
+        <label class="inline-toggle">
+          <input type="checkbox" id="new-invert" checked> <span data-i18n="labelInvert">Invert</span>
+        </label>
+        <label class="inline-toggle">
+          <input type="checkbox" id="new-monochrome"> <span data-i18n="labelMono">Mono</span>
+        </label>
+        <button id="btn-add" type="button" data-i18n="btnAdd">Add</button>
+      </div>
+      <p id="add-error" class="error hidden" role="alert" aria-live="polite"></p>
+    </div>
+
+    <!-- Sites list -->
+    <div class="sites-section">
+      <div class="sites-header">
+        <h2 data-i18n="optConfiguredSites">Configured Sites</h2>
+        <span id="storage-usage" class="storage-usage" aria-live="polite"></span>
+      </div>
+      <p id="empty-message" class="empty hidden" data-i18n="optEmptyMessage">No sites configured yet.</p>
+      <table id="sites-table" class="hidden">
+        <caption class="sr-only" data-i18n="captionSitesTable">Configured sites for color inversion</caption>
+        <thead>
+          <tr>
+            <th scope="col" class="col-domain" data-i18n="thDomain">Domain</th>
+            <th scope="col" class="col-toggle" data-i18n="thInvert">Invert</th>
+            <th scope="col" class="col-toggle" data-i18n="thMono">Mono</th>
+            <th scope="col" class="col-toggle" data-i18n="thImgProtect">Img Protect</th>
+            <th scope="col" class="col-action"><span class="sr-only" data-i18n="thActions">Actions</span></th>
+          </tr>
+        </thead>
+        <tbody id="sites-body"></tbody>
+      </table>
+    </div>
+
+  </div>
+<script src="../shared.js"></script>
+  <script src="../i18n.js"></script>
+  <script src="../theme.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

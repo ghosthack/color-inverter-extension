@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Інвертор кольорів",
+    "description": "Extension name shown in Chrome toolbar and Web Store."
+  },
+  "extDescription": {
+    "message": "Інвертуйте кольори на певних веб-сайтах з додатковим монохромним фільтром. Налаштування задаються для кожного домену з ієрархічним зіставленням.",
+    "description": "Extension description shown in Web Store and chrome://extensions."
+  },
+
+  "popupTitle": {
+    "message": "Інвертор кольорів",
+    "description": "Title displayed in the popup header."
+  },
+  "popupNoSite": {
+    "message": "Неможливо застосувати фільтри до цієї сторінки.",
+    "description": "Shown when the popup is opened on a non-http page."
+  },
+  "permissionHint": {
+    "message": "Дозвольте цьому розширенню застосовувати фільтри на цьому сайті.",
+    "description": "Hint text shown above the permission button."
+  },
+  "btnAllow": {
+    "message": "Дозволити на цьому сайті",
+    "description": "Button to request host permission for the current site."
+  },
+  "labelInvertColors": {
+    "message": "Інвертувати кольори",
+    "description": "Toggle label for color inversion in the popup."
+  },
+  "labelMonochrome": {
+    "message": "Монохром",
+    "description": "Toggle label for monochrome filter in the popup."
+  },
+  "labelProtectImages": {
+    "message": "Захистити зображення",
+    "description": "Toggle label for image protection in the popup."
+  },
+  "hintCanvasProtect": {
+    "message": "Спробуйте на сайтах із canvas, напр. G Docs.",
+    "description": "Hint text for the image protection toggle."
+  },
+  "matchedRulePrefix": {
+    "message": "Відповідне правило:",
+    "description": "Label prefix before the matched domain name."
+  },
+  "btnQuickAddInvert": {
+    "message": "Швидке додавання – Інвертувати цей сайт",
+    "description": "Button to add the current site with inversion in one click."
+  },
+  "btnQuickAddAllow": {
+    "message": "Швидке додавання – Дозволити й інвертувати",
+    "description": "Button that grants permission and enables inversion in one click."
+  },
+  "btnManageInSettings": {
+    "message": "Керувати в налаштуваннях",
+    "description": "Button to open the options page for the current site."
+  },
+  "footerManageAll": {
+    "message": "Керувати всіма сайтами",
+    "description": "Link in the popup footer to open the full settings page."
+  },
+  "themeToggleLight": {
+    "message": "Перемкнути на світлий режим",
+    "description": "Tooltip for theme toggle when in dark mode."
+  },
+  "themeToggleDark": {
+    "message": "Перемкнути на темний режим",
+    "description": "Tooltip for theme toggle when in light mode."
+  },
+
+  "optTitle": {
+    "message": "Інвертор кольорів – Налаштування сайтів",
+    "description": "Page title and heading of the options page."
+  },
+  "optDescription": {
+    "message": "Керуйте тим, які домени мають фільтри інверсії кольорів та/або монохрому. Більш конкретні домени перевизначають менш конкретні (напр. $SUB$ перевизначає $PARENT$).",
+    "description": "Introductory paragraph on the options page.",
+    "placeholders": {
+      "sub": { "content": "$1", "example": "sub.example.com" },
+      "parent": { "content": "$2", "example": "example.com" }
+    }
+  },
+  "optImportExport": {
+    "message": "Імпорт / Експорт",
+    "description": "Section heading for import/export."
+  },
+  "btnExport": {
+    "message": "Експорт JSON",
+    "description": "Button to export site settings as JSON."
+  },
+  "btnImport": {
+    "message": "Імпорт JSON",
+    "description": "Button to import site settings from a JSON file."
+  },
+  "optAddDomain": {
+    "message": "Додати домен",
+    "description": "Section heading for the add-domain form."
+  },
+  "placeholderDomain": {
+    "message": "напр. example.com",
+    "description": "Placeholder text in the domain input field."
+  },
+  "labelDomainName": {
+    "message": "Назва домену",
+    "description": "Screen-reader label for the domain input."
+  },
+  "labelInvert": {
+    "message": "Інверсія",
+    "description": "Short label for the invert checkbox in the add form and table header."
+  },
+  "labelMono": {
+    "message": "Моно",
+    "description": "Short label for the monochrome checkbox in the add form and table header."
+  },
+  "btnAdd": {
+    "message": "Додати",
+    "description": "Button to add a new domain."
+  },
+  "optConfiguredSites": {
+    "message": "Налаштовані сайти",
+    "description": "Section heading for the site list."
+  },
+  "optEmptyMessage": {
+    "message": "Сайти ще не налаштовані.",
+    "description": "Shown when the site list is empty."
+  },
+  "thDomain": {
+    "message": "Домен",
+    "description": "Table column header for the domain name."
+  },
+  "thInvert": {
+    "message": "Інверсія",
+    "description": "Table column header for the invert toggle."
+  },
+  "thMono": {
+    "message": "Моно",
+    "description": "Table column header for the monochrome toggle."
+  },
+  "thImgProtect": {
+    "message": "Захист зображень",
+    "description": "Table column header for image protection."
+  },
+  "thActions": {
+    "message": "Дії",
+    "description": "Screen-reader table column header for the remove button."
+  },
+  "captionSitesTable": {
+    "message": "Сайти, налаштовані для інверсії кольорів",
+    "description": "Screen-reader caption for the sites table."
+  },
+
+  "errorInvalidDomain": {
+    "message": "\"$DOMAIN$\" не є дійсним доменом.",
+    "description": "Error shown when the user enters an invalid domain.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "not a domain!" }
+    }
+  },
+  "errorDuplicateDomain": {
+    "message": "\"$DOMAIN$\" вже існує. Відредагуйте нижче.",
+    "description": "Error shown when the user tries to add a domain that already exists.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "errorPermissionDenied": {
+    "message": "Дозвіл відхилено — неможливо додати цей сайт.",
+    "description": "Error shown when the user denies the host permission prompt."
+  },
+  "errorImportCancelled": {
+    "message": "Дозвіл відхилено — імпорт скасовано.",
+    "description": "Alert shown when import permissions are denied."
+  },
+  "errorImportFailed": {
+    "message": "Не вдалося імпортувати: $ERROR$",
+    "description": "Alert shown when JSON import fails.",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Unexpected token" }
+    }
+  },
+  "btnRemove": {
+    "message": "X",
+    "description": "Remove button text in the site table."
+  },
+  "titleRemoveDomain": {
+    "message": "Видалити $DOMAIN$",
+    "description": "Tooltip and aria-label for the remove button.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "titleImgProtect": {
+    "message": "Захистити зображення від інверсії. Спробуйте на сайтах із canvas, напр. G Docs.",
+    "description": "Tooltip for the image protection checkbox in the table."
+  },
+  "storageUsage": {
+    "message": "$USED$ КБ / $LIMIT$ КБ ($PERCENT$%)",
+    "description": "Storage usage indicator text.",
+    "placeholders": {
+      "used": { "content": "$1", "example": "0.3" },
+      "limit": { "content": "$2", "example": "8" },
+      "percent": { "content": "$3", "example": "4" }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Färginverterare",
+    "description": "Extension name shown in Chrome toolbar and Web Store."
+  },
+  "extDescription": {
+    "message": "Invertera färger på specifika webbplatser med valfritt monokromt filter. Inställningar gäller per domän med hierarkisk matchning.",
+    "description": "Extension description shown in Web Store and chrome://extensions."
+  },
+
+  "popupTitle": {
+    "message": "Färginverterare",
+    "description": "Title displayed in the popup header."
+  },
+  "popupNoSite": {
+    "message": "Kan inte tillämpa filter på den här sidan.",
+    "description": "Shown when the popup is opened on a non-http page."
+  },
+  "permissionHint": {
+    "message": "Tillåt det här tillägget att tillämpa filter på den här webbplatsen.",
+    "description": "Hint text shown above the permission button."
+  },
+  "btnAllow": {
+    "message": "Tillåt på den här webbplatsen",
+    "description": "Button to request host permission for the current site."
+  },
+  "labelInvertColors": {
+    "message": "Invertera färger",
+    "description": "Toggle label for color inversion in the popup."
+  },
+  "labelMonochrome": {
+    "message": "Monokrom",
+    "description": "Toggle label for monochrome filter in the popup."
+  },
+  "labelProtectImages": {
+    "message": "Skydda bilder",
+    "description": "Toggle label for image protection in the popup."
+  },
+  "hintCanvasProtect": {
+    "message": "Prova på canvas-webbplatser, t.ex. G Docs.",
+    "description": "Hint text for the image protection toggle."
+  },
+  "matchedRulePrefix": {
+    "message": "Matchad regel:",
+    "description": "Label prefix before the matched domain name."
+  },
+  "btnQuickAddInvert": {
+    "message": "Snabbtillägg – Invertera den här webbplatsen",
+    "description": "Button to add the current site with inversion in one click."
+  },
+  "btnQuickAddAllow": {
+    "message": "Snabbtillägg – Tillåt och invertera",
+    "description": "Button that grants permission and enables inversion in one click."
+  },
+  "btnManageInSettings": {
+    "message": "Hantera i inställningar",
+    "description": "Button to open the options page for the current site."
+  },
+  "footerManageAll": {
+    "message": "Hantera alla webbplatser",
+    "description": "Link in the popup footer to open the full settings page."
+  },
+  "themeToggleLight": {
+    "message": "Byt till ljust läge",
+    "description": "Tooltip for theme toggle when in dark mode."
+  },
+  "themeToggleDark": {
+    "message": "Byt till mörkt läge",
+    "description": "Tooltip for theme toggle when in light mode."
+  },
+
+  "optTitle": {
+    "message": "Färginverterare – Webbplatsinställningar",
+    "description": "Page title and heading of the options page."
+  },
+  "optDescription": {
+    "message": "Hantera vilka domäner som har färginvertering och/eller monokroma filter. Mer specifika domäner åsidosätter mindre specifika (t.ex. $SUB$ åsidosätter $PARENT$).",
+    "description": "Introductory paragraph on the options page.",
+    "placeholders": {
+      "sub": { "content": "$1", "example": "sub.example.com" },
+      "parent": { "content": "$2", "example": "example.com" }
+    }
+  },
+  "optImportExport": {
+    "message": "Importera / Exportera",
+    "description": "Section heading for import/export."
+  },
+  "btnExport": {
+    "message": "Exportera JSON",
+    "description": "Button to export site settings as JSON."
+  },
+  "btnImport": {
+    "message": "Importera JSON",
+    "description": "Button to import site settings from a JSON file."
+  },
+  "optAddDomain": {
+    "message": "Lägg till domän",
+    "description": "Section heading for the add-domain form."
+  },
+  "placeholderDomain": {
+    "message": "t.ex. example.com",
+    "description": "Placeholder text in the domain input field."
+  },
+  "labelDomainName": {
+    "message": "Domännamn",
+    "description": "Screen-reader label for the domain input."
+  },
+  "labelInvert": {
+    "message": "Invertera",
+    "description": "Short label for the invert checkbox in the add form and table header."
+  },
+  "labelMono": {
+    "message": "Mono",
+    "description": "Short label for the monochrome checkbox in the add form and table header."
+  },
+  "btnAdd": {
+    "message": "Lägg till",
+    "description": "Button to add a new domain."
+  },
+  "optConfiguredSites": {
+    "message": "Konfigurerade webbplatser",
+    "description": "Section heading for the site list."
+  },
+  "optEmptyMessage": {
+    "message": "Inga webbplatser konfigurerade ännu.",
+    "description": "Shown when the site list is empty."
+  },
+  "thDomain": {
+    "message": "Domän",
+    "description": "Table column header for the domain name."
+  },
+  "thInvert": {
+    "message": "Invertera",
+    "description": "Table column header for the invert toggle."
+  },
+  "thMono": {
+    "message": "Mono",
+    "description": "Table column header for the monochrome toggle."
+  },
+  "thImgProtect": {
+    "message": "Bildskydd",
+    "description": "Table column header for image protection."
+  },
+  "thActions": {
+    "message": "Åtgärder",
+    "description": "Screen-reader table column header for the remove button."
+  },
+  "captionSitesTable": {
+    "message": "Webbplatser konfigurerade för färginvertering",
+    "description": "Screen-reader caption for the sites table."
+  },
+
+  "errorInvalidDomain": {
+    "message": "\"$DOMAIN$\" är inte en giltig domän.",
+    "description": "Error shown when the user enters an invalid domain.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "not a domain!" }
+    }
+  },
+  "errorDuplicateDomain": {
+    "message": "\"$DOMAIN$\" finns redan. Redigera nedan.",
+    "description": "Error shown when the user tries to add a domain that already exists.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "errorPermissionDenied": {
+    "message": "Behörighet nekad — kan inte lägga till den här webbplatsen.",
+    "description": "Error shown when the user denies the host permission prompt."
+  },
+  "errorImportCancelled": {
+    "message": "Behörighet nekad — import avbruten.",
+    "description": "Alert shown when import permissions are denied."
+  },
+  "errorImportFailed": {
+    "message": "Importen misslyckades: $ERROR$",
+    "description": "Alert shown when JSON import fails.",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Unexpected token" }
+    }
+  },
+  "btnRemove": {
+    "message": "X",
+    "description": "Remove button text in the site table."
+  },
+  "titleRemoveDomain": {
+    "message": "Ta bort $DOMAIN$",
+    "description": "Tooltip and aria-label for the remove button.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "titleImgProtect": {
+    "message": "Skydda bilder från invertering. Prova på canvas-webbplatser, t.ex. G Docs.",
+    "description": "Tooltip for the image protection checkbox in the table."
+  },
+  "storageUsage": {
+    "message": "$USED$ KB / $LIMIT$ KB ($PERCENT$%)",
+    "description": "Storage usage indicator text.",
+    "placeholders": {
+      "used": { "content": "$1", "example": "0.3" },
+      "limit": { "content": "$2", "example": "8" },
+      "percent": { "content": "$3", "example": "4" }
+    }
+  }
+}

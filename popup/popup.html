@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title data-i18n="popupTitle">Color Inverter</title>
+  <script src="../theme-init.js"></script>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <div class="popup-header">
+      <h1 data-i18n="popupTitle">Color Inverter</h1>
+      <button id="theme-toggle" class="theme-toggle-sm" data-i18n-title="themeToggleDark" data-i18n-aria-label="themeToggleDark" title="Switch to dark mode" aria-label="Switch to dark mode">🌙</button>
+    </div>
+
+    <div id="no-site" class="message hidden">
+      <p data-i18n="popupNoSite">Cannot apply filters to this page.</p>
+    </div>
+
+    <div id="site-controls" class="hidden">
+      <div class="current-domain">
+        <span id="domain-label" class="domain-text"></span>
+      </div>
+
+      <div id="permission-row" class="permission-row hidden">
+        <p class="permission-hint" data-i18n="permissionHint">Allow this extension to apply filters on this site.</p>
+        <button id="btn-allow" class="btn-allow" type="button" data-i18n="btnAllow">Allow on this site</button>
+      </div>
+
+      <div class="control-row">
+        <label class="toggle-label" for="toggle-invert">
+          <span class="label-text" data-i18n="labelInvertColors">Invert Colors</span>
+          <div class="toggle-switch">
+            <input type="checkbox" id="toggle-invert">
+            <span class="slider"></span>
+          </div>
+        </label>
+      </div>
+
+      <div class="control-row">
+        <label class="toggle-label" for="toggle-monochrome">
+          <span class="label-text" data-i18n="labelMonochrome">Monochrome</span>
+          <div class="toggle-switch">
+            <input type="checkbox" id="toggle-monochrome">
+            <span class="slider"></span>
+          </div>
+        </label>
+      </div>
+
+      <div class="control-row hidden" id="canvas-protect-row">
+        <label class="toggle-label" for="toggle-canvas-protect">
+          <span class="label-text" data-i18n="labelProtectImages">Protect Images</span>
+          <div class="toggle-switch">
+            <input type="checkbox" id="toggle-canvas-protect" checked>
+            <span class="slider"></span>
+          </div>
+        </label>
+        <small class="hint-text" data-i18n="hintCanvasProtect">Try in canvas sites, ex. G Docs.</small>
+      </div>
+
+      <div id="match-info" class="match-info hidden">
+        <small><span data-i18n="matchedRulePrefix">Matched rule:</span> <strong id="matched-domain"></strong></small>
+      </div>
+
+      <div id="quick-add-row" class="quick-add-row hidden">
+        <button id="btn-quick-add" class="btn-quick-add" type="button"></button>
+      </div>
+    </div>
+
+    <div class="footer">
+      <a id="open-options" href="#" data-i18n="footerManageAll">Manage All Sites</a>
+      <span id="version-label" class="version-label"></span>
+    </div>
+  </div>
+<script src="../shared.js"></script>
+  <script src="../i18n.js"></script>
+  <script src="../theme.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

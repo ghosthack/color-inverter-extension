@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Renk Tersleyici",
+    "description": "Extension name shown in Chrome toolbar and Web Store."
+  },
+  "extDescription": {
+    "message": "Belirli web sitelerinde isteğe bağlı monokrom filtresiyle renkleri tersine çevirin. Ayarlar, hiyerarşik eşleşme ile alan adına özeldir.",
+    "description": "Extension description shown in Web Store and chrome://extensions."
+  },
+
+  "popupTitle": {
+    "message": "Renk Tersleyici",
+    "description": "Title displayed in the popup header."
+  },
+  "popupNoSite": {
+    "message": "Bu sayfaya filtre uygulanamıyor.",
+    "description": "Shown when the popup is opened on a non-http page."
+  },
+  "permissionHint": {
+    "message": "Bu uzantının bu sitede filtre uygulamasına izin verin.",
+    "description": "Hint text shown above the permission button."
+  },
+  "btnAllow": {
+    "message": "Bu sitede izin ver",
+    "description": "Button to request host permission for the current site."
+  },
+  "labelInvertColors": {
+    "message": "Renkleri Tersle",
+    "description": "Toggle label for color inversion in the popup."
+  },
+  "labelMonochrome": {
+    "message": "Monokrom",
+    "description": "Toggle label for monochrome filter in the popup."
+  },
+  "labelProtectImages": {
+    "message": "Görselleri Koru",
+    "description": "Toggle label for image protection in the popup."
+  },
+  "hintCanvasProtect": {
+    "message": "Canvas sitelerinde deneyin, ör. G Dokümanlar.",
+    "description": "Hint text for the image protection toggle."
+  },
+  "matchedRulePrefix": {
+    "message": "Eşleşen kural:",
+    "description": "Label prefix before the matched domain name."
+  },
+  "btnQuickAddInvert": {
+    "message": "Hızlı Ekle – Bu Siteyi Tersle",
+    "description": "Button to add the current site with inversion in one click."
+  },
+  "btnQuickAddAllow": {
+    "message": "Hızlı Ekle – İzin Ver ve Tersle",
+    "description": "Button that grants permission and enables inversion in one click."
+  },
+  "btnManageInSettings": {
+    "message": "Ayarlarda Yönet",
+    "description": "Button to open the options page for the current site."
+  },
+  "footerManageAll": {
+    "message": "Tüm Siteleri Yönet",
+    "description": "Link in the popup footer to open the full settings page."
+  },
+  "themeToggleLight": {
+    "message": "Açık moda geç",
+    "description": "Tooltip for theme toggle when in dark mode."
+  },
+  "themeToggleDark": {
+    "message": "Koyu moda geç",
+    "description": "Tooltip for theme toggle when in light mode."
+  },
+
+  "optTitle": {
+    "message": "Renk Tersleyici – Site Ayarları",
+    "description": "Page title and heading of the options page."
+  },
+  "optDescription": {
+    "message": "Hangi alan adlarında renk tersleme ve/veya monokrom filtrelerin uygulanacağını yönetin. Daha spesifik alan adları daha az spesifik olanları geçersiz kılar (ör. $SUB$, $PARENT$ alan adını geçersiz kılar).",
+    "description": "Introductory paragraph on the options page.",
+    "placeholders": {
+      "sub": { "content": "$1", "example": "sub.example.com" },
+      "parent": { "content": "$2", "example": "example.com" }
+    }
+  },
+  "optImportExport": {
+    "message": "İçe Aktar / Dışa Aktar",
+    "description": "Section heading for import/export."
+  },
+  "btnExport": {
+    "message": "JSON Dışa Aktar",
+    "description": "Button to export site settings as JSON."
+  },
+  "btnImport": {
+    "message": "JSON İçe Aktar",
+    "description": "Button to import site settings from a JSON file."
+  },
+  "optAddDomain": {
+    "message": "Alan Adı Ekle",
+    "description": "Section heading for the add-domain form."
+  },
+  "placeholderDomain": {
+    "message": "ör. example.com",
+    "description": "Placeholder text in the domain input field."
+  },
+  "labelDomainName": {
+    "message": "Alan adı",
+    "description": "Screen-reader label for the domain input."
+  },
+  "labelInvert": {
+    "message": "Tersle",
+    "description": "Short label for the invert checkbox in the add form and table header."
+  },
+  "labelMono": {
+    "message": "Mono",
+    "description": "Short label for the monochrome checkbox in the add form and table header."
+  },
+  "btnAdd": {
+    "message": "Ekle",
+    "description": "Button to add a new domain."
+  },
+  "optConfiguredSites": {
+    "message": "Yapılandırılmış Siteler",
+    "description": "Section heading for the site list."
+  },
+  "optEmptyMessage": {
+    "message": "Henüz yapılandırılmış site yok.",
+    "description": "Shown when the site list is empty."
+  },
+  "thDomain": {
+    "message": "Alan Adı",
+    "description": "Table column header for the domain name."
+  },
+  "thInvert": {
+    "message": "Tersle",
+    "description": "Table column header for the invert toggle."
+  },
+  "thMono": {
+    "message": "Mono",
+    "description": "Table column header for the monochrome toggle."
+  },
+  "thImgProtect": {
+    "message": "Görsel Koru",
+    "description": "Table column header for image protection."
+  },
+  "thActions": {
+    "message": "İşlemler",
+    "description": "Screen-reader table column header for the remove button."
+  },
+  "captionSitesTable": {
+    "message": "Renk tersleme için yapılandırılmış siteler",
+    "description": "Screen-reader caption for the sites table."
+  },
+
+  "errorInvalidDomain": {
+    "message": "\"$DOMAIN$\" geçerli bir alan adı değil.",
+    "description": "Error shown when the user enters an invalid domain.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "not a domain!" }
+    }
+  },
+  "errorDuplicateDomain": {
+    "message": "\"$DOMAIN$\" zaten mevcut. Aşağıdan düzenleyin.",
+    "description": "Error shown when the user tries to add a domain that already exists.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "errorPermissionDenied": {
+    "message": "İzin reddedildi — bu site eklenemiyor.",
+    "description": "Error shown when the user denies the host permission prompt."
+  },
+  "errorImportCancelled": {
+    "message": "İzin reddedildi — içe aktarma iptal edildi.",
+    "description": "Alert shown when import permissions are denied."
+  },
+  "errorImportFailed": {
+    "message": "İçe aktarma başarısız: $ERROR$",
+    "description": "Alert shown when JSON import fails.",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Unexpected token" }
+    }
+  },
+  "btnRemove": {
+    "message": "X",
+    "description": "Remove button text in the site table."
+  },
+  "titleRemoveDomain": {
+    "message": "$DOMAIN$ alan adını kaldır",
+    "description": "Tooltip and aria-label for the remove button.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "titleImgProtect": {
+    "message": "Görselleri terslemeye karşı koruyun. Canvas sitelerinde deneyin, ör. G Dokümanlar.",
+    "description": "Tooltip for the image protection checkbox in the table."
+  },
+  "storageUsage": {
+    "message": "$USED$ KB / $LIMIT$ KB ($PERCENT$%)",
+    "description": "Storage usage indicator text.",
+    "placeholders": {
+      "used": { "content": "$1", "example": "0.3" },
+      "limit": { "content": "$2", "example": "8" },
+      "percent": { "content": "$3", "example": "4" }
+    }
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "extName": {
+    "message": "Color Inverter",
+    "description": "Extension name shown in Chrome toolbar and Web Store."
+  },
+  "extDescription": {
+    "message": "Invert colors on specific websites with optional monochrome filter. Settings are per-domain with hierarchical matching.",
+    "description": "Extension description shown in Web Store and chrome://extensions."
+  },
+
+  "popupTitle": {
+    "message": "Color Inverter",
+    "description": "Title displayed in the popup header."
+  },
+  "popupNoSite": {
+    "message": "Cannot apply filters to this page.",
+    "description": "Shown when the popup is opened on a non-http page."
+  },
+  "permissionHint": {
+    "message": "Allow this extension to apply filters on this site.",
+    "description": "Hint text shown above the permission button."
+  },
+  "btnAllow": {
+    "message": "Allow on this site",
+    "description": "Button to request host permission for the current site."
+  },
+  "labelInvertColors": {
+    "message": "Invert Colors",
+    "description": "Toggle label for color inversion in the popup."
+  },
+  "labelMonochrome": {
+    "message": "Monochrome",
+    "description": "Toggle label for monochrome filter in the popup."
+  },
+  "labelProtectImages": {
+    "message": "Protect Images",
+    "description": "Toggle label for image protection in the popup."
+  },
+  "hintCanvasProtect": {
+    "message": "Try in canvas sites, ex. G Docs.",
+    "description": "Hint text for the image protection toggle."
+  },
+  "matchedRulePrefix": {
+    "message": "Matched rule:",
+    "description": "Label prefix before the matched domain name."
+  },
+  "btnQuickAddInvert": {
+    "message": "Quick Add – Invert This Site",
+    "description": "Button to add the current site with inversion in one click."
+  },
+  "btnQuickAddAllow": {
+    "message": "Quick Add – Allow & Invert",
+    "description": "Button that grants permission and enables inversion in one click."
+  },
+  "btnManageInSettings": {
+    "message": "Manage in Settings",
+    "description": "Button to open the options page for the current site."
+  },
+  "footerManageAll": {
+    "message": "Manage All Sites",
+    "description": "Link in the popup footer to open the full settings page."
+  },
+  "themeToggleLight": {
+    "message": "Switch to light mode",
+    "description": "Tooltip for theme toggle when in dark mode."
+  },
+  "themeToggleDark": {
+    "message": "Switch to dark mode",
+    "description": "Tooltip for theme toggle when in light mode."
+  },
+
+  "optTitle": {
+    "message": "Color Inverter – Site Settings",
+    "description": "Page title and heading of the options page."
+  },
+  "optDescription": {
+    "message": "Manage which domains have color inversion and/or monochrome filters. More specific domains override less specific ones (e.g. $SUB$ overrides $PARENT$).",
+    "description": "Introductory paragraph on the options page.",
+    "placeholders": {
+      "sub": { "content": "$1", "example": "sub.example.com" },
+      "parent": { "content": "$2", "example": "example.com" }
+    }
+  },
+  "optImportExport": {
+    "message": "Import / Export",
+    "description": "Section heading for import/export."
+  },
+  "btnExport": {
+    "message": "Export JSON",
+    "description": "Button to export site settings as JSON."
+  },
+  "btnImport": {
+    "message": "Import JSON",
+    "description": "Button to import site settings from a JSON file."
+  },
+  "optAddDomain": {
+    "message": "Add Domain",
+    "description": "Section heading for the add-domain form."
+  },
+  "placeholderDomain": {
+    "message": "e.g. example.com",
+    "description": "Placeholder text in the domain input field."
+  },
+  "labelDomainName": {
+    "message": "Domain name",
+    "description": "Screen-reader label for the domain input."
+  },
+  "labelInvert": {
+    "message": "Invert",
+    "description": "Short label for the invert checkbox in the add form and table header."
+  },
+  "labelMono": {
+    "message": "Mono",
+    "description": "Short label for the monochrome checkbox in the add form and table header."
+  },
+  "btnAdd": {
+    "message": "Add",
+    "description": "Button to add a new domain."
+  },
+  "optConfiguredSites": {
+    "message": "Configured Sites",
+    "description": "Section heading for the site list."
+  },
+  "optEmptyMessage": {
+    "message": "No sites configured yet.",
+    "description": "Shown when the site list is empty."
+  },
+  "thDomain": {
+    "message": "Domain",
+    "description": "Table column header for the domain name."
+  },
+  "thInvert": {
+    "message": "Invert",
+    "description": "Table column header for the invert toggle."
+  },
+  "thMono": {
+    "message": "Mono",
+    "description": "Table column header for the monochrome toggle."
+  },
+  "thImgProtect": {
+    "message": "Img Protect",
+    "description": "Table column header for image protection."
+  },
+  "thActions": {
+    "message": "Actions",
+    "description": "Screen-reader table column header for the remove button."
+  },
+  "captionSitesTable": {
+    "message": "Configured sites for color inversion",
+    "description": "Screen-reader caption for the sites table."
+  },
+
+  "errorInvalidDomain": {
+    "message": "\"$DOMAIN$\" is not a valid domain.",
+    "description": "Error shown when the user enters an invalid domain.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "not a domain!" }
+    }
+  },
+  "errorDuplicateDomain": {
+    "message": "\"$DOMAIN$\" already exists. Edit it below.",
+    "description": "Error shown when the user tries to add a domain that already exists.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "errorPermissionDenied": {
+    "message": "Permission denied — cannot add this site.",
+    "description": "Error shown when the user denies the host permission prompt."
+  },
+  "errorImportCancelled": {
+    "message": "Permission denied — import cancelled.",
+    "description": "Alert shown when import permissions are denied."
+  },
+  "errorImportFailed": {
+    "message": "Failed to import: $ERROR$",
+    "description": "Alert shown when JSON import fails.",
+    "placeholders": {
+      "error": { "content": "$1", "example": "Unexpected token" }
+    }
+  },
+  "btnRemove": {
+    "message": "X",
+    "description": "Remove button text in the site table."
+  },
+  "titleRemoveDomain": {
+    "message": "Remove $DOMAIN$",
+    "description": "Tooltip and aria-label for the remove button.",
+    "placeholders": {
+      "domain": { "content": "$1", "example": "example.com" }
+    }
+  },
+  "titleImgProtect": {
+    "message": "Protect images from inversion. Try in canvas sites, ex. G Docs.",
+    "description": "Tooltip for the image protection checkbox in the table."
+  },
+  "storageUsage": {
+    "message": "$USED$ KB / $LIMIT$ KB ($PERCENT$%)",
+    "description": "Storage usage indicator text.",
+    "placeholders": {
+      "used": { "content": "$1", "example": "0.3" },
+      "limit": { "content": "$2", "example": "8" },
+      "percent": { "content": "$3", "example": "4" }
+    }
+  }
+}

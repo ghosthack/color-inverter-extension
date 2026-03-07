@@ -1,0 +1,343 @@
+/* ── Popup Styles ── */
+
+.hidden { display: none; }
+
+/* ── CSS Variables (Light theme – default) ── */
+
+:root {
+  --bg-page: #f8f9fa;
+  --bg-card: #fff;
+  --bg-card-border: #e0e0e0;
+  --bg-chip: #e8eaf6;
+  --text-primary: #1a1a2e;
+  --text-secondary: #555;
+  --text-chip: #303f9f;
+  --text-link: #1565c0;
+  --match-bg: #fff3e0;
+  --match-text: #e65100;
+  --accent: #4CAF50;
+  --toggle-track: #ccc;
+  --toggle-knob: #fff;
+  --btn-quick: #5c6bc0;
+  --btn-quick-hover: #3f51b5;
+  --text-muted: #707070;
+}
+
+/* ── Dark theme ── */
+
+[data-theme="dark"] {
+  --bg-page: #1a1a2e;
+  --bg-card: #2a2a3e;
+  --bg-card-border: #3a3a50;
+  --bg-chip: #333350;
+  --text-primary: #e0e0e6;
+  --text-secondary: #a0a0b0;
+  --text-chip: #9fa8da;
+  --text-link: #82b1ff;
+  --match-bg: #3e2723;
+  --match-text: #ffab91;
+  --accent: #4CAF50;
+  --toggle-track: #4a4a60;
+  --toggle-knob: #e0e0e6;
+  --btn-quick: #5c6bc0;
+  --btn-quick-hover: #7986cb;
+  --text-muted: #9090b0;
+}
+
+/* -- Anti-flicker: hide until theme is confirmed -- */
+
+html {
+  background: var(--bg-page);
+}
+
+body {
+  opacity: 0;
+}
+
+body.theme-ready {
+  opacity: 1;
+  transition: opacity 0.08s ease-in;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.875rem;
+  color: var(--text-primary);
+  background: var(--bg-page);
+  min-width: 280px;
+}
+
+.popup {
+  padding: 1rem;
+}
+
+/* ── Popup header ── */
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.875rem;
+}
+
+.popup-header h1 {
+  margin-bottom: 0;
+}
+
+h1 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.875rem;
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+h1::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background: linear-gradient(90deg, #000 50%, #fff 50%);
+  border-radius: 50%;
+  border: 1.5px solid #999;
+  flex-shrink: 0;
+}
+
+/* ── Theme toggle (small, for popup) ── */
+
+.theme-toggle-sm {
+  background: var(--bg-card);
+  border: 1px solid var(--bg-card-border);
+  border-radius: 6px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 0.875rem;
+  padding: 0;
+  transition: background 0.2s, border-color 0.2s;
+  flex-shrink: 0;
+}
+
+.theme-toggle-sm:hover {
+  border-color: var(--btn-quick);
+}
+
+/* ── Domain chip ── */
+
+.current-domain {
+  background: var(--bg-chip);
+  border-radius: 6px;
+  padding: 0.5rem 0.75rem;
+  margin-bottom: 0.875rem;
+  text-align: center;
+  word-break: break-all;
+}
+
+.domain-text {
+  font-weight: 600;
+  font-size: 0.8125rem;
+  color: var(--text-chip);
+}
+
+/* ── Permission prompt ── */
+
+.permission-row {
+  margin-bottom: 0.875rem;
+}
+
+.permission-hint {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.btn-allow {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: var(--btn-quick);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-allow:hover {
+  background: var(--btn-quick-hover);
+}
+
+/* ── Control rows ── */
+
+.control-row {
+  margin-bottom: 0.625rem;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  padding: 0.375rem 0;
+}
+
+.label-text {
+  font-size: 0.875rem;
+}
+
+/* ── Toggle switch (pixel-precise to avoid sub-pixel rendering) ── */
+
+.toggle-switch {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  flex-shrink: 0;
+}
+
+.toggle-switch input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  inset: 0;
+  background: var(--toggle-track);
+  border-radius: 24px;
+  transition: background 0.25s;
+  cursor: pointer;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  left: 3px;
+  bottom: 3px;
+  background: var(--toggle-knob);
+  border-radius: 50%;
+  transition: transform 0.25s;
+}
+
+.toggle-switch input:checked + .slider {
+  background: var(--accent);
+}
+
+.toggle-switch input:checked + .slider::before {
+  transform: translateX(20px);
+}
+
+.toggle-switch input:focus-visible + .slider {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+/* ── Match info ── */
+
+.match-info {
+  background: var(--match-bg);
+  border-radius: 4px;
+  padding: 0.375rem 0.625rem;
+  margin-top: 0.25rem;
+  margin-bottom: 0.375rem;
+}
+
+.match-info small {
+  color: var(--match-text);
+  font-size: 0.75rem;
+}
+
+/* ── Messages ── */
+
+.message p {
+  color: var(--text-secondary);
+  text-align: center;
+  padding: 0.75rem 0;
+}
+
+/* ── Quick Add button ── */
+/* ── Hint text ── */
+
+.hint-text {
+  display: block;
+  font-size: 0.6875rem;
+  color: var(--text-muted);
+  margin-top: 0.125rem;
+  padding-left: 0.125rem;
+}
+
+
+.quick-add-row {
+  margin-bottom: 0.625rem;
+}
+
+.btn-quick-add {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  background: var(--btn-quick);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-quick-add:hover {
+  background: var(--btn-quick-hover);
+}
+
+/* ── Footer ── */
+
+.footer {
+  border-top: 1px solid var(--bg-card-border);
+  margin-top: 0.75rem;
+  padding-top: 0.625rem;
+  text-align: center;
+}
+
+.footer a {
+  color: var(--text-link);
+  text-decoration: none;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.version-label {
+  display: block;
+  font-size: 0.625rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* ── Reduced motion ── */
+
+@media (prefers-reduced-motion: reduce) {
+  .slider,
+  .slider::before {
+    transition: none;
+  }
+  body.theme-ready {
+    transition: none;
+  }
+}
