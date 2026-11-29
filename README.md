@@ -4,7 +4,8 @@ Chrome extension that inverts colors on specific websites with optional monochro
 
 ## Install
 
-[Chrome Web Store](https://chromewebstore.google.com/detail/color-inverter/) (link active after store approval)
+Add to chrome via [Color Inverter at Google Chrome Web Store](https://chromewebstore.google.com/detail/color-inverter/pakfjohanjhjlfhhbdbgjgjagpohiiao):
+- [https://chromewebstore.google.com/detail/color-inverter/pakfjohanjhjlfhhbdbgjgjagpohiiao](https://chromewebstore.google.com/detail/color-inverter/pakfjohanjhjlfhhbdbgjgjagpohiiao)
 
 Or load unpacked:
 
