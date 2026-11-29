@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "दिखावट",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "रंग थीम",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "डिफ़ॉल्ट शेड (ग्रेस्केल)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "ओरिजिनल ब्लू",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "आयात / निर्यात",
     "description": "Section heading for import/export."

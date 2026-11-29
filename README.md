@@ -21,7 +21,7 @@ Or load unpacked:
 - **Image protection** -- images, videos, and canvas elements are re-inverted so they display normally; toggle off for canvas-heavy apps like Google Docs
 - **Works in iframes** -- filters apply inside embedded frames
 - **Background-image detection** -- CSS background images on leaf elements are detected and preserved
-- **Light and dark theme** -- popup and settings page follow your system preference
+- **Light and dark mode with color themes** -- popup and settings page support light/dark mode plus a choice of the default grayscale `default-shade` or the blue-tinted `original-blue` palette
 - **Import/export** -- back up your site list as JSON and restore on another machine
 - **Minimal permissions** -- site access is requested only when you enable a filter, never at install time
 - **Internationalized** -- available in 21 languages

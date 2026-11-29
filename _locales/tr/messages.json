@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Görünüm",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Renk teması",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Varsayılan Ton (gri tonlama)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Orijinal Mavi",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "İçe Aktar / Dışa Aktar",
     "description": "Section heading for import/export."

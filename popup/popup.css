@@ -2,9 +2,59 @@
 
 .hidden { display: none; }
 
-/* ── CSS Variables (Light theme – default) ── */
+/* ── CSS Variables ──
+ * Two axes: light/dark mode (data-theme) × color theme (data-color-theme).
+ * "default-shade" (grayscale) is the default; "original-blue" is the original
+ * blue-tinted palette.
+ */
 
-:root {
+/* ── default-shade · light (default) ── */
+
+:root,
+:root[data-color-theme="default-shade"] {
+  --bg-page: #f8f8f8;
+  --bg-card: #fff;
+  --bg-card-border: #e0e0e0;
+  --bg-chip: #e8e8e8;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555;
+  --text-chip: #424242;
+  --text-link: #424242;
+  --match-bg: #eee;
+  --match-text: #616161;
+  --accent: #616161;
+  --toggle-track: #ccc;
+  --toggle-knob: #fff;
+  --btn-quick: #757575;
+  --btn-quick-hover: #616161;
+  --text-muted: #707070;
+}
+
+/* ── default-shade · dark ── */
+
+:root[data-theme="dark"],
+:root[data-color-theme="default-shade"][data-theme="dark"] {
+  --bg-page: #1a1a1a;
+  --bg-card: #2a2a2a;
+  --bg-card-border: #3a3a3a;
+  --bg-chip: #333;
+  --text-primary: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --text-chip: #c8c8c8;
+  --text-link: #bdbdbd;
+  --match-bg: #333;
+  --match-text: #bdbdbd;
+  --accent: #757575;
+  --toggle-track: #4a4a4a;
+  --toggle-knob: #e0e0e0;
+  --btn-quick: #616161;
+  --btn-quick-hover: #757575;
+  --text-muted: #909090;
+}
+
+/* ── original-blue · light (original palette) ── */
+
+:root[data-color-theme="original-blue"] {
   --bg-page: #f8f9fa;
   --bg-card: #fff;
   --bg-card-border: #e0e0e0;
@@ -23,9 +73,9 @@
   --text-muted: #707070;
 }
 
-/* ── Dark theme ── */
+/* ── original-blue · dark (original palette) ── */
 
-[data-theme="dark"] {
+:root[data-color-theme="original-blue"][data-theme="dark"] {
   --bg-page: #1a1a2e;
   --bg-card: #2a2a3e;
   --bg-card-border: #3a3a50;

@@ -312,6 +312,7 @@ chrome.storage.onChanged.addListener((changes, area) => {
 i18nPage();
 renderSites();
 
-/* ── Theme toggle (shared via theme.js) ── */
+/* ── Theme toggle + color theme picker (shared via theme.js) ── */
 const $themeToggle = document.getElementById("theme-toggle");
 initTheme($themeToggle, { transition: true });
+initColorTheme(document.getElementById("color-theme"), { transition: true });

@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Зовнішній вигляд",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Кольорова тема",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Відтінок за замовчуванням (градації сірого)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Оригінальний синій",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Імпорт / Експорт",
     "description": "Section heading for import/export."

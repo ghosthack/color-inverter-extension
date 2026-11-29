@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Внешний вид",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Цветовая тема",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Оттенок по умолчанию (градации серого)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Оригинальный синий",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Импорт / Экспорт",
     "description": "Section heading for import/export."

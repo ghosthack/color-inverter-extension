@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "ลักษณะ",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "ธีมสี",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "เฉดเริ่มต้น (ระดับสีเทา)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "น้ำเงินต้นฉบับ",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "นำเข้า / ส่งออก",
     "description": "Section heading for import/export."
