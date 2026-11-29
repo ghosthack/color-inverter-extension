@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "외관",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "색상 테마",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "기본 음영(회색조)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "오리지널 블루",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "가져오기 / 내보내기",
     "description": "Section heading for import/export."

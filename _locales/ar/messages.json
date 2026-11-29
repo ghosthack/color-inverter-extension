@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "المظهر",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "سمة اللون",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "الظل الافتراضي (تدرج الرمادي)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "الأزرق الأصلي",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "استيراد / تصدير",
     "description": "Section heading for import/export."

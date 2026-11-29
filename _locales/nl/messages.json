@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Weergave",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Kleurthema",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Standaardtint (grijstinten)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Origineel blauw",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Importeren / Exporteren",
     "description": "Section heading for import/export."

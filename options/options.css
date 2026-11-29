@@ -16,9 +16,72 @@
   border: 0;
 }
 
-/* ── CSS Variables (Light theme – default) ── */
+/* ── CSS Variables ──
+ * Two axes: light/dark mode (data-theme) × color theme (data-color-theme).
+ * "default-shade" (grayscale) is the default; "original-blue" is the original
+ * blue-tinted palette. :root with no data-color-theme falls back to
+ * default-shade so fresh installs and old caches get the new default.
+ */
 
-:root {
+/* ── default-shade · light (default) ── */
+
+:root,
+:root[data-color-theme="default-shade"] {
+  --bg-page: #f8f8f8;
+  --bg-card: #fff;
+  --bg-card-border: #e0e0e0;
+  --text-primary: #1a1a1a;
+  --text-secondary: #555;
+  --text-heading: #333;
+  --text-muted: #707070;
+  --text-empty: #707070;
+  --code-bg: #e8e8e8;
+  --input-border: #ccc;
+  --input-bg: #fff;
+  --input-text: #1a1a1a;
+  --input-focus: #707070;
+  --row-border: #f0f0f0;
+  --thead-border: #eee;
+  --accent: #616161;
+  --accent-hover: #424242;
+  --btn-secondary: #757575;
+  --btn-secondary-hover: #616161;
+  --btn-danger: #424242;
+  --btn-danger-hover: #212121;
+  --error-color: #616161;
+}
+
+/* ── default-shade · dark ── */
+
+:root[data-theme="dark"],
+:root[data-color-theme="default-shade"][data-theme="dark"] {
+  --bg-page: #1a1a1a;
+  --bg-card: #2a2a2a;
+  --bg-card-border: #3a3a3a;
+  --text-primary: #e0e0e0;
+  --text-secondary: #a0a0a0;
+  --text-heading: #c8c8c8;
+  --text-muted: #909090;
+  --text-empty: #909090;
+  --code-bg: #333;
+  --input-border: #4a4a4a;
+  --input-bg: #222;
+  --input-text: #e0e0e0;
+  --input-focus: #9e9e9e;
+  --row-border: #333;
+  --thead-border: #3a3a3a;
+  --accent: #757575;
+  --accent-hover: #616161;
+  --btn-secondary: #616161;
+  --btn-secondary-hover: #757575;
+  --btn-danger: #424242;
+  --btn-danger-hover: #212121;
+  --error-color: #bdbdbd;
+}
+
+/* ── original-blue · light (original palette) ── */
+
+:root[data-color-theme="original-blue"] {
   --bg-page: #f8f9fa;
   --bg-card: #fff;
   --bg-card-border: #e0e0e0;
@@ -43,9 +106,9 @@
   --error-color: #d32f2f;
 }
 
-/* ── Dark theme ── */
+/* ── original-blue · dark (original palette) ── */
 
-[data-theme="dark"] {
+:root[data-color-theme="original-blue"][data-theme="dark"] {
   --bg-page: #1a1a2e;
   --bg-card: #2a2a3e;
   --bg-card-border: #3a3a50;
@@ -361,6 +424,8 @@ tbody td input[type="checkbox"] {
   height: 18px;
   accent-color: var(--accent);
   cursor: pointer;
+  margin: 0;
+  vertical-align: middle;
 }
 
 .btn-remove {
@@ -369,6 +434,7 @@ tbody td input[type="checkbox"] {
   padding: 0.25rem 0.625rem;
   font-size: 0.75rem;
   border-radius: 4px;
+  vertical-align: middle;
 }
 
 .btn-remove:hover {
@@ -401,6 +467,46 @@ tbody td input[type="checkbox"] {
   background: var(--btn-secondary-hover);
 }
 
+/* ── Appearance ── */
+
+.appearance-section {
+  background: var(--bg-card);
+  border: 1px solid var(--bg-card-border);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.appearance-row {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-wrap: wrap;
+}
+
+.appearance-row label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.appearance-row select {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--input-border);
+  border-radius: 6px;
+  font-size: 0.875rem;
+  background: var(--input-bg);
+  color: var(--input-text);
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.appearance-row select:focus {
+  border-color: var(--input-focus);
+  outline: 2px solid var(--input-focus);
+  outline-offset: -2px;
+}
+
 /* ── Reduced motion ── */
 
 @media (prefers-reduced-motion: reduce) {
@@ -415,7 +521,8 @@ tbody td input[type="checkbox"] {
   }
   button,
   .theme-toggle,
-  .form-row input[type="text"] {
+  .form-row input[type="text"],
+  .appearance-row select {
     transition: none;
   }
 }

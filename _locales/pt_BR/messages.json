@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Aparência",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Tema de cores",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Tom padrão (tons de cinza)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Azul original",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Importar / Exportar",
     "description": "Section heading for import/export."

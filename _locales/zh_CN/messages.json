@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "外观",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "颜色主题",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "默认色调（灰度）",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "原版蓝色",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "导入 / 导出",
     "description": "Section heading for import/export."

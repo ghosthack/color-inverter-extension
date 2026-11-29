@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "外観",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "カラーテーマ",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "デフォルトシェード（グレースケール）",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "オリジナルブルー",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "インポート / エクスポート",
     "description": "Section heading for import/export."

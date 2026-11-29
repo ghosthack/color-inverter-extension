@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Tampilan",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Tema warna",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Rona default (grayscale)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Biru asli",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Impor / Ekspor",
     "description": "Section heading for import/export."

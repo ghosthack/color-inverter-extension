@@ -81,6 +81,22 @@
       "parent": { "content": "$2", "example": "example.com" }
     }
   },
+  "optAppearance": {
+    "message": "Giao diện",
+    "description": "Section heading for the appearance settings."
+  },
+  "labelColorTheme": {
+    "message": "Chủ đề màu",
+    "description": "Label for the color theme picker."
+  },
+  "themeDefaultShade": {
+    "message": "Sắc thái mặc định (thang độ xám)",
+    "description": "Name of the default grayscale color theme."
+  },
+  "themeOriginalBlue": {
+    "message": "Xanh dương gốc",
+    "description": "Name of the blue-tinted color theme."
+  },
   "optImportExport": {
     "message": "Nhập / Xuất",
     "description": "Section heading for import/export."
